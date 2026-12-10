@@ -152,7 +152,7 @@ h1,h2{line-height:1.05;text-wrap:balance;margin:0 0 12px}h2{font-size:clamp(24px
 <script>{
 const cars=[
 {n:'Carro 1',l:'5 de 5 lugares',p:[['Lucas','motorista'],['Acompanhante do Lucas',''],['Samuel',''],['Anna Clara',''],['Anna Julia','']]},
-{n:'Carro 2',l:'4 de 5 lugares · 1 vaga livre',p:[['Igor','motorista'],['Eduardo','reserva'],['Dayane',''],['Arthur','reserva']]}];
+{n:'Carro 2',l:'5 de 5 lugares',p:[['Igor','motorista'],['Eduardo','reserva'],['Dayane',''],['Arthur','reserva'],['Acompanhante da Anna Clara','']]}];
 document.getElementById('cars').innerHTML=cars.map(c=>`<div class="car"><h3>${c.n}</h3><p>${c.l}</p><ul>${c.p.map(([n,t])=>`<li><span>${n}</span><span class="tag">${t}</span></li>`).join('')}</ul></div>`).join('');
 const T=new Date('2027-01-15T00:00:00-03:00').getTime();
 const el=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0');
