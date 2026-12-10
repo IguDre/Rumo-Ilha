@@ -142,6 +142,23 @@ h1,h2{line-height:1.05;text-wrap:balance;margin:0 0 12px}h2{font-size:clamp(24px
 .tag{font-size:13px;font-weight:600;color:var(--coral);white-space:nowrap}
 @media(max-width:600px){.cars{grid-template-columns:1fr}}
 </style>
+<style>
+.avisos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.av{background:var(--deep);color:#f2ead8;border-radius:18px;padding:22px}
+.av h3{margin:0 0 6px;font-size:20px;color:#ffd9b0}
+.av .big{font-size:clamp(28px,4vw,40px);font-weight:800;line-height:1.1;margin:0 0 8px;white-space:nowrap}
+.av p{margin:0;color:#cfe3e6}
+.av .pend{display:inline-block;margin-top:10px;background:#ff6b4a;color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+@media(max-width:600px){.avisos{grid-template-columns:1fr}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Avisos do dono da casa</h2>
+<div class="avisos">
+<div class="av"><h3>Táxi-boat</h3><div class="big">5h às 23h</div><p>R$ 5. Levem dinheiro em mãos.</p></div>
+<div class="av"><h3>Piscina</h3><div class="big">até 20h</div><p>Liberada até as 20h.</p><span class="pend">Negociando até 22h</span></div>
+</div>
+</div></section>
+
 <section class="band" style="padding-top:0"><div class="wrap">
 <h2>Quem vai em qual carro</h2>
 <div class="cars" id="cars"></div>
